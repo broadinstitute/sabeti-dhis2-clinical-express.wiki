@@ -3,4 +3,5 @@ Creo que al final había encontrado que docker-compose stop y docker-compose res
 Quizás antes de continuar agregando cosas, probá agregar algo custom y luego hacer 
 
 docker-compose stop
+
 docker-compose restart
