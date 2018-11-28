@@ -8,6 +8,12 @@ If the installation process goes well, one should be able to launch the local se
 sudo -u dhis /home/dhis/tomcat-dhis/bin/startup.sh
 ```
 
+stop it with:
+
+```
+sudo -u dhis /home/dhis/tomcat-dhis/bin/shutdown.sh
+``` 
+
 and get the log with:
 
 ```
