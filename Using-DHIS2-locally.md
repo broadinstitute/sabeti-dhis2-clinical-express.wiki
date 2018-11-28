@@ -45,3 +45,5 @@ sudo tail -f /home/dhis/tomcat-dhis/logs/catalina.out
 The default URL for the local server is:
 
 http://localhost:8080 
+
+Use the the appropriate port number, if changed in the ``` tomcat-dhis/conf/server.xml``` file.
