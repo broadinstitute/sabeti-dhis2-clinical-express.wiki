@@ -7,3 +7,13 @@ If the installation process goes well, one should be able to launch the local se
 ```
 sudo -u dhis /home/dhis/tomcat-dhis/bin/startup.sh
 ```
+
+and get the log with:
+
+```
+sudo tail -f /home/dhis/tomcat-dhis/logs/catalina.out
+```
+
+The default URL for the local server is:
+
+http://localhost:8080 
