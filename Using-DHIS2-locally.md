@@ -49,3 +49,7 @@ The default URL for the local server is:
 http://localhost:8080 
 
 Use the the appropriate port number, if changed in the ``` tomcat-dhis/conf/server.xml``` file.
+
+## Running the DHIS2 server from a Virtual Machine
+
+A possible development setup is to have Linux VM on VirtualBox running the DHIS2 server on a Windows host, and accessing the data from the host using DHIS2's API endpoints. This requires useing [host-only](https://www.virtualbox.org/manual/ch06.html#network_hostonly) network adapter in the VM settings, as discussed [here](https://serverfault.com/a/136811) and setting the VM's IP address in the /etc/hosts file. With this, it would be possible to open the DHIS2 server from an internet browser on the host machine using the VM's hostname or IP address.
